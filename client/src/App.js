@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Container, Typography, Box, CircularProgress, Alert } from '@mui/material';
+import { Container, Typography, Box, CircularProgress, Alert, Divider } from '@mui/material';
 import NotesTable from './components/NotesTable';
 import { fetchNotes } from './api';
 
@@ -34,7 +34,10 @@ function App() {
 
       {error && <Alert severity="error">{error}</Alert>}
 
+
       {!loading && !error && <NotesTable notes={notes} />}
+      <Divider sx={{ my: 4 }} />
+      {/* TODO: Implement the UI for the corresponding question set */}
     </Container>
   );
 }
